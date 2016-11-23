@@ -1,6 +1,4 @@
 Drop D tuning
-
-###Verse 1
 ```
 Avar                   E/D
 There's someone in the can
