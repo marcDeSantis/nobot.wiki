@@ -46,6 +46,16 @@ It's not a war machine. It's not a war machine
 G
 It's not a war machine. It's not a war machine
 F#dom7
+
+Asus     G     F#     D
+Asus              G     
+Don't push me I'm just a man
+F#                   D
+I've got ideas and a voice
+Asus              G     
+The atmosphere is burning 
+F#                   D
+I've got still got my voice
 ```
 
 #### Funny Chords
