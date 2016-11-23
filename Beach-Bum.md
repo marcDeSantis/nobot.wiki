@@ -1,4 +1,11 @@
 Drop D tuning
+
+#### Funny Chords
+[[https://github.com/marcDeSantis/nobot/blob/master/images/Avar.png]]
+[[https://github.com/marcDeSantis/nobot/blob/master/images/E-D.png]]
+[[https://github.com/marcDeSantis/nobot/blob/master/images/F%23dom7.png]]
+[[https://github.com/marcDeSantis/nobot/blob/master/images/Gvar.png]]
+
 ```
 Avar                   E/D
 There's someone in the can
@@ -57,9 +64,3 @@ The atmosphere is burning
 F#                   D
 I've got still got my voice
 ```
-
-#### Funny Chords
-[[https://github.com/marcDeSantis/nobot/blob/master/images/Avar.png]]
-[[https://github.com/marcDeSantis/nobot/blob/master/images/E-D.png]]
-[[https://github.com/marcDeSantis/nobot/blob/master/images/F%23dom7.png]]
-[[https://github.com/marcDeSantis/nobot/blob/master/images/Gvar.png]]
