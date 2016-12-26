@@ -52,7 +52,7 @@ A
 It's not a war machine. It's not a war machine
 G
 It's not a war machine. It's not a war machine
-F#dom7
+F#dom7                  Gsus4
 
 Asus     G     F#     D
 Asus              G     
