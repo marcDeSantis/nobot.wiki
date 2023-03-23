@@ -8,7 +8,7 @@ Verse
 D                    A
 Put in an appearance at Doc Holliday's
 D                    A
-It's the weather for warn hats and gloves
+It's the weather for warm hats and gloves
 D                A
 All the bags are packed
 G                C#m/E
