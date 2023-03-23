@@ -1,5 +1,6 @@
 Capo 3
 
+```
 Intro
 C
 Intro opening - 8x
@@ -53,3 +54,4 @@ G               F
 Now it seems to be
   C      Am7
 A silver day
+```
