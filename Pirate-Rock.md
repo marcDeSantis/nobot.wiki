@@ -1,5 +1,6 @@
 ```
 Drum Intro (4 measures)
+C     B       E
 Riff (guitars only)
 Riff (add keys)
 Riff (add bass)
@@ -21,22 +22,27 @@ There was no hope for our women and no hope for our kin.
 
 We've got stiff limbs of Hutchinson.
 
+G                      Eb
 The vitamins escape my mind.
+G                      Eb
 We'll get it off the boat in time.
 
+G            Eb
 Don't let it show
 Don't let it show (let it go away)
 Don't let it show
 Don't let it show (you've got to walk the plank)
 
+C     B       E
 When we get back on land, you're gonna sue me - sure.
-When we get back on land, you're gonna sue me - sure.
+Your mouth can't hold your teeth, and your legs are torn
 (funny riff)
-When we get back on land, you're gonna sue me - sure. (3 chops)
-When we get back on land, you're gonna sue me - sure. (funny riff)
-When we get back on land, you're gonna sue me - sure. (4 chops)
+We'll navigate to Belize, past the coral shore (3 chops) (Captain on deck)
+where the women kiss your feet and the food is pure (funny riff)
+Put your mind at ease until the morning comes (4 chops)
 When we get back on land, you're gonna sue me - sure. (doppler sound)
 
+G            Eb
 Don't let it show
 Don't let it show (let it go away)
 Don't let it show
