@@ -38,7 +38,7 @@ When we get back on land, you're gonna sue me - sure.
 Your mouth can't hold your teeth, and your legs are torn
 (funny riff)
 We'll navigate to Belize, past the coral shore (3 chops) (Captain on deck)
-where the women kiss your feet and the food is pure (funny riff)
+the women will kiss your feet and the food's so pure (funny riff)
 Put your mind at ease until the morning comes (4 chops)
 When we get back on land, you're gonna sue me - sure. (doppler sound)
 
