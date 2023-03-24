@@ -1,5 +1,6 @@
 nobot song sheets:
 * [[Beach Bum|Beach Bum]]
+* [[Fast Bus|Fast Bus]]
 * [[Grass Marsh|Grass Marsh]]
 * [[Charles Chimmey|Charles Chimmey]]
 * [[On My Way|On My Way]]
